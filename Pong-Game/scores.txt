@@ -1,0 +1,26 @@
+player 1 won | 0:3
+player 1 won | 0:3
+player 1 won | 0:3
+player 2 won | 3:1
+player 1 won | 3:0
+player 1 won | 3:0
+player 1 won | 3:0
+player 1 won | 3:0
+player 1 won | 3:0
+player 2 won | 3:0
+player 1 won | 3:2
+player 1 won | 3:0
+player 1 won | 3:0
+player 1 won | 3:0
+player 1 won | 3:0
+player 1 won | 3:1
+player 1 won | 3:0
+ai won | 3:0
+player 1 won | 3:2
+player 1 won | 3:1
+player 1 won | 3:1
+player 1 won | 3:2
+ai won | 3:2
+player 1 won | 3:0
+player 2 won | 3:2
+player 2 won | 3:2
